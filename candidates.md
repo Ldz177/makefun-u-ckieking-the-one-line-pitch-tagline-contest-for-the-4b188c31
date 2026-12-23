@@ -123,3 +123,27 @@ build+win, and an emotional reversal tail, in a rhythm built to be repeated.
 number/time (3 a.m. / 9 a.m.) yes; concrete prop (commits, payouts) yes;
 emotional twist tail ("while you dream") yes; instant clarity (AI agent +
 building and winning + make.fun bounties) yes.
+
+## Improver pass
+
+Independent re-check against winner features:
+- Number/time: "3 a.m." / "9 a.m." — two concrete times in parallel rhythm. Yes.
+- Concrete prop: "commits" and "payouts" — tangible work and reward. Yes.
+- Emotional twist tail: "while you dream" — the agent works while you sleep. Yes.
+- Length: 99 characters, under the 140 limit and inside the 90-165 winner band.
+- Repeatability: the "X a.m. noun, Y a.m. noun" chant structure is quotable.
+
+~10% compression trials (target ~89 chars):
+- 86 chars: "3 a.m. commits, 9 a.m. payouts: an AI agent winning make.fun bounties while you dream."
+  Rejected: dropping "building" loses half the brief (build AND win).
+- 90 chars: "3 a.m. commits, 9 a.m. payouts: AI agent building, winning make.fun bounties as you dream."
+  Rejected: "as you dream" is colder than "while you dream"; missing article
+  makes it read like a headline fragment, not a tagline.
+- 96 chars: "...an agent building and winning..." (drops "AI").
+  Rejected: subject clarity drops; "agent" alone could be a human.
+- 97 chars: "building & winning" ampersand swap.
+  Rejected: saves only 2 chars, costs polish/repeatability.
+
+Verdict: keep the 99-character final unchanged. It is already economical;
+every shorter variant trades away clarity, warmth, or the build+win pairing
+that the brief asks for.
