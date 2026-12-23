@@ -1,0 +1,6 @@
+dev/
+claim-code.txt
+*.bundle
+bundle*.json
+*.tar.gz
+__pycache__/
